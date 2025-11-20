@@ -1,0 +1,34 @@
+nav{
+    background-color: #d69a3f;
+    color: white;
+    height: 65px;
+    font-weight: 600;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.navbar-title{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); /* 中央寄せ */
+}
+
+.navbar-search-btn {
+    margin-left: auto;
+    margin-right: 70px;
+    background-color: #ffffff;
+    color: #d69a3f;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.navbar-search-btn:hover {
+    opacity: 0.9;
+}

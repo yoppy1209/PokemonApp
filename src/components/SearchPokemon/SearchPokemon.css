@@ -1,0 +1,68 @@
+/* モーダル内のコンテンツ全体 */
+.search-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 320px;
+  }
+  
+  /* タイトル */
+  .search-title {
+    margin: 0 0 4px;
+    font-size: 18px;
+  }
+  
+  /* ラベル＋入力欄（縦並び） */
+  .search-label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+  }
+  
+  /* 入力欄 */
+  .search-input {
+    padding: 6px 8px;
+    font-size: 16px;
+  }
+  
+  .search-input::placeholder {
+    color: #bbb;
+  }
+  
+  /* 下部のボタンエリア：右寄せ＋横並び */
+  .search-footer {
+    margin-top: 12px;
+    display: flex;
+    justify-content: flex-end; /* 右寄せ */
+    gap: 8px;                  /* ボタン間の余白 */
+  }
+  
+  /* 閉じるボタン（サブアクション） */
+  .search-cancel-btn {
+    background-color: #ccc;
+    color: #333;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  /* 検索ボタン（メインアクション） */
+  .search-submit-btn {
+    background-color: #d69a3f;  /* Navbar と合わせてる */
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .search-cancel-btn:hover,
+  .search-submit-btn:hover {
+    opacity: 0.9;
+  }
+  
